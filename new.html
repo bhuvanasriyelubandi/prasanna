@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>New page</title>
+    </head>
+    <body>
+        <button onclick="handleClick()">CLICK ME</button>
+        <button onclick="handleclick()">PROMPT</button>
+        <button onclick="handleClick2()">CONFIRM</button>
+       
+          
+        <script>
+            function handleClick() {
+                alert('Button clicked!');
+            }
+            function handleclick(){
+
+                
+                let name = prompt('What is your name?');
+                alert('Hello, ' + name + '!');
+            }
+
+            function handleClick2() {
+                let x = confirm("Are you sure you want to proceed?");
+                if (x) {
+                    alert("Proceeding...");
+                } else {
+                    alert("Action cancelled.");
+                }
+            }
+        </script>
+    </body>
+</html>
